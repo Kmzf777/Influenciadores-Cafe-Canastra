@@ -11,7 +11,7 @@ foi movido), celular primeiro. O kit de design fica em `public/assets/` e carreg
 
 | Endereço | Para quem |
 |---|---|
-| `/convidados/` | 20%: criadores que a Canastra convidou |
+| `/convidados/` | **Guia do criador (refeito em 03/12/2026):** tutorial de vídeo e live, sem conta de comissão. Intro de boas-vindas, 8 formatos, 19 vídeos de afiliados e 8 lives com link, pode e não pode. Layout próprio em `app/(guia)/`, conteúdo em `lib/guia-criador.ts`, estética dos PDFs dos criadores (Bricolage Grotesque + Nunito) |
 | `/solicitantes/` | 10%: criadores que pediram a amostra |
 | `/` | porta do QR: lê a UTM e manda para a página certa; sem UTM, mostra os dois botões |
 
@@ -23,7 +23,7 @@ https://<domínio>/?utm_source=cartilha&utm_medium=qr&utm_campaign=time-canastra
 https://<domínio>/?utm_source=cartilha&utm_medium=qr&utm_campaign=time-canastra&utm_content=solicitantes-10
 ```
 
-As duas páginas são o mesmo guia (`components/Guia.tsx`): ganhos por venda, calculadora, mês por ritmo e por
+`/solicitantes/` e a porta `/` seguem no kit antigo (`app/(kit)/`, `components/Guia.tsx`): ganhos por venda, calculadora, mês por ritmo e por
 views, vídeo e LIVE, o kit (café de verdade e embalagens vazias de cenário), a família e a fazenda, os vídeos de
 orientação, o passo a passo, pode e não pode, e no fim os botões das Comunidades de WhatsApp.
 
