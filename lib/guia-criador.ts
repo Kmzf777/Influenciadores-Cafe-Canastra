@@ -12,10 +12,10 @@ export const contato = {
 };
 
 export const fatos = [
-  { k: "Origem", v: "Fazenda Divinéia, em Pratinha/MG, na Serra da Canastra" },
-  { k: "Família", v: "Planta café desde 1985" },
-  { k: "Nota", v: "84 pontos SCA. O Microlote tem 86" },
-  { k: "Torra", v: "Própria, feita pela família" },
+  { k: "Origem", v: "Fazenda Divinéia, em Pratinha/MG, na Serra da Canastra, a 1.250 m de altitude" },
+  { k: "Família", v: "Planta café ali desde 1985. É ela mesma que colhe e torra" },
+  { k: "Nota", v: "84 pontos na escala SCA. O Microlote tem 86" },
+  { k: "Pureza", v: "100% arábica, de uma fazenda só, torrado sob demanda" },
 ];
 
 export const kit = {
@@ -26,20 +26,20 @@ export const kit = {
 
 export const passos = [
   {
-    t: "Ponha os cafés na vitrine",
-    d: "Na Central de Afiliados do TikTok Shop, adicione os produtos do Café Canastra. Todos estão liberados para você.",
+    t: "Os cafés na sua vitrine",
+    d: "Na Central de Afiliados do TikTok Shop, todos os produtos do Café Canastra já estão liberados para você adicionar.",
   },
   {
-    t: "Prove antes de gravar",
-    d: "Passe os três cafés do kit. Você só fala bem do sabor que já sentiu.",
+    t: "Provar antes de gravar",
+    d: "Vale passar os três cafés do kit com calma. Fica mais fácil falar de um sabor que você já sentiu.",
   },
   {
-    t: "Grave um formato por vez",
-    d: "Escolha um dos 8 formatos, assista aos vídeos de exemplo e grave o seu com o celular, em casa.",
+    t: "Um formato de cada vez",
+    d: "Mais abaixo há oito ideias de vídeo, cada uma com exemplos. Dá para começar pela que mais combina com você.",
   },
   {
-    t: "Poste com a sacolinha",
-    d: "Ligue o produto no vídeo antes de publicar. Sem o carrinho laranja, o vídeo não vende.",
+    t: "A sacolinha no vídeo",
+    d: "Um lembrete: é o produto ligado ao vídeo que faz o carrinho laranja aparecer para quem assiste.",
   },
 ];
 
@@ -52,12 +52,12 @@ export const ganchos = [
 ];
 
 export const gravacao = [
-  { t: "Celular parado, um plano só", d: "Você atrás da mesa, os pacotes enfileirados na altura do peito, falando para a lente. Cozinha, sala ou varanda de verdade." },
-  { t: "Só as mãos, se preferir", d: "Abrir a caixa, ler a embalagem com o dedo, preparar o café. Não precisa aparecer para vender." },
+  { t: "Celular parado, um plano só", d: "A pessoa atrás da mesa, os pacotes enfileirados na altura do peito, falando para a lente. Cozinha, sala ou varanda de verdade." },
+  { t: "Só as mãos também vende", d: "Abrir a caixa, ler a embalagem com o dedo, preparar o café. Muitos dos vídeos não mostram o rosto de ninguém." },
   { t: "O produto perto da lente", d: "A cada poucos segundos: o pacote ao lado do rosto, a colher de pó, a xícara." },
   { t: "Um texto fixo no topo", d: "O gancho ou o preço, o vídeo inteiro. Quase ninguém usa legenda animada." },
-  { t: "Fim que emenda no começo", d: "A última frase puxa a primeira e o vídeo roda duas ou três vezes. Vale para os de 11 a 22 segundos." },
-  { t: "O mesmo convite no fim", d: "“Tá no carrinho laranja aqui embaixo”, apontando para baixo." },
+  { t: "Fim que emenda no começo", d: "A última frase puxa a primeira e o vídeo roda duas ou três vezes. Aparece nos vídeos de 11 a 22 segundos." },
+  { t: "O mesmo convite no fim", d: "“Tá no carrinho laranja aqui embaixo”, com a mão apontando para baixo." },
 ];
 
 export type Formato = {
@@ -76,40 +76,40 @@ export const formatos: Formato[] = [
     id: "F1", nome: "Oferta na mão", dur: "15 a 20 s", cor: "cereja",
     para: "Qualquer produto. É o formato que os afiliados mais repetem.",
     gancho: "O pacote ao lado do rosto e o preço escrito na tela.",
-    passos: ["Gancho de 2 segundos", "Uma frase do que é: a origem ou os 84 pontos", "Um motivo para comprar agora", "“Carrinho laranja”, apontando para baixo"],
-    dica: "Não fale o número do preço. Diga “olha o preço que tá no carrinho laranja” e escreva o valor no texto do vídeo: ele muda toda semana.",
+    passos: ["Um gancho de 2 segundos", "Uma frase do que é: a origem ou os 84 pontos", "Um motivo para comprar agora", "O “carrinho laranja”, com a mão apontando para baixo"],
+    dica: "O preço muda toda semana. Quem diz “olha o preço que tá no carrinho laranja” e deixa o valor só no texto do vídeo não precisa regravar.",
   },
   {
     id: "F2", nome: "Lendo o pacote", dur: "25 a 35 s", cor: "ceu",
     para: "Quem não quer aparecer. A embalagem faz o roteiro.",
     gancho: "O dedo em “84 pontos” ou “Serra da Canastra” e a fala “olha o que tá escrito aqui”.",
-    passos: ["Frente do pacote", "O dedo em cada informação: origem, pontuação, torra, peso", "A xícara pronta", "Carrinho laranja"],
+    passos: ["A frente do pacote", "O dedo em cada informação: origem, pontuação, torra, peso", "A xícara pronta", "O carrinho laranja"],
   },
   {
     id: "F3", nome: "Chegou: abrindo a caixa", dur: "20 a 35 s", cor: "sol",
     para: "Kits, cápsulas e drips: caixa com várias unidades.",
     gancho: "A caixa fechada na mesa e o primeiro rasgo, com o som.",
-    passos: ["Abra a caixa", "Tire cada produto e mostre de frente, perto da lente", "Enfileire na mesa", "Abra um pacote, cheire e reaja"],
+    passos: ["A caixa sendo aberta", "Cada produto de frente, perto da lente", "Todos enfileirados na mesa", "Um pacote aberto, o cheiro e a reação"],
     dica: "Funciona com fala (“olha como chega”) ou sem fala nenhuma, só com o som.",
   },
   {
     id: "F4", nome: "Tira-teima da torra", dur: "35 a 50 s", cor: "folha",
     para: "Moído de 250 g e 500 g, e o 1 kg. Foi o formato mais curtido e salvo da pesquisa.",
     gancho: "Dois montes de pó lado a lado num prato branco. Texto: “a diferença tá na cor”.",
-    passos: ["Os dois pós vistos de cima", "Uma colher de cada perto da lente", "Cheire os dois", "Coe os dois e mostre as xícaras de vidro contra a janela"],
-    dica: "O café comum entra sem a marca aparecer. Compare só cor, cheiro e torra.",
+    passos: ["Os dois pós vistos de cima", "Uma colher de cada perto da lente", "O cheiro dos dois", "Os dois coados, em xícaras de vidro contra a janela"],
+    dica: "O café comum entra sem a marca aparecer, e a comparação fica só em cor, cheiro e torra.",
   },
   {
     id: "F5", nome: "Passo a passo de 1 minuto", dur: "20 a 35 s", cor: "ceu",
     para: "Drip e cápsula: mostrar como usa já é o argumento.",
     gancho: "“Vou mostrar como é fácil” ou “sem coador, sem bagunça”.",
-    passos: ["A caixa", "Abra o sachê e encaixe as abas na caneca", "Água em três vezes", "Tire o sachê e dê o primeiro gole"],
+    passos: ["A caixa", "O sachê aberto, com as abas encaixadas na caneca", "A água em três vezes", "O sachê saindo e o primeiro gole"],
   },
   {
     id: "F6", nome: "Tour do kit", dur: "25 a 35 s", cor: "sol",
     para: "Kit Degustação, kits de 2 kg, cápsulas e drips de sabores diferentes.",
     gancho: "Todos os produtos enfileirados e o nome deles numa frase só.",
-    passos: ["A linha de produtos", "Levante um por vez, com uma frase concreta de sabor", "Kit contra avulso: a conta", "Carrinho laranja"],
+    passos: ["A linha de produtos", "Um por vez na mão, com uma frase concreta de sabor", "A conta do kit contra o avulso", "O carrinho laranja"],
   },
   {
     id: "F7", nome: "Close sem fala", dur: "15 a 25 s", cor: "cereja",
@@ -121,7 +121,7 @@ export const formatos: Formato[] = [
     id: "F8", nome: "Cheira, prova e fala", dur: "30 a 45 s", cor: "folha",
     para: "Canela e Microlote, que pedem descrição de sabor.",
     gancho: "Abrir o pacote e cheirar na frente da câmera, com a reação.",
-    passos: ["Abra e cheire", "Coe, em um corte curto", "O gole", "Uma frase de sabor concreta: “lembra chocolate”, “doce sem açúcar”"],
+    passos: ["O pacote aberto e o cheiro", "O café sendo coado, em um corte curto", "O gole", "Uma frase de sabor concreta: “lembra chocolate”, “final cítrico”"],
   },
 ];
 
@@ -258,18 +258,18 @@ export const refs: Ref[] = [
 ];
 
 export const jogadas = [
-  { t: "Abra com uma pergunta", d: "No lugar do “oi, gente”: “Seu café de supermercado amarga? Fica um minuto que eu te mostro por quê.”" },
-  { t: "Preço escrito, o tempo todo", d: "Um quadro branco ou um cartão de papel ao seu lado, com “de X por Y”. Use o preço cheio de verdade do anúncio." },
-  { t: "Um campeão por vez", d: "Fique de 20 a 30 minutos em um produto e avise a troca: “daqui a 20 minutos eu passo para o kit”." },
-  { t: "Fixe o produto de que você fala", d: "Deixe fixado por pelo menos 10 minutos. Trocou de assunto, troque o fixado." },
-  { t: "Diga o número da sacolinha", d: "“Toca no carrinho laranja, é o número 1.” Ninguém se perde na lista." },
+  { t: "Uma pergunta na abertura", d: "No lugar do “oi, gente”, algo como: “Seu café de supermercado amarga? Fica um minuto que eu te mostro por quê.”" },
+  { t: "O preço escrito o tempo todo", d: "Um quadro branco ou um cartão de papel ao lado, com “de X por Y”, usando o preço cheio de verdade do anúncio." },
+  { t: "Um campeão por vez", d: "De 20 a 30 minutos em um produto, com a troca avisada: “daqui a 20 minutos eu passo para o kit”." },
+  { t: "O produto da fala fixado", d: "Costuma ficar fixado por pelo menos 10 minutos. Quando o assunto muda, o fixado muda junto." },
+  { t: "O número da sacolinha", d: "“Toca no carrinho laranja, é o número 1.” Ajuda ninguém a se perder na lista." },
   { t: "Boas-vindas a cada leva", d: "Em 15 segundos: “Chegou agora? Café especial da Serra da Canastra, direto da fazenda. Tá no carrinho laranja.”" },
-  { t: "Repita sem medo", d: "Quem entra fica pouco. Os estúdios falam a mesma oferta vinte vezes, até a venda sair." },
-  { t: "Mostre o preparo", d: "Moa, passe o café e leve a xícara até quase encostar na lente." },
-  { t: "Some o kit na frente da câmera", d: "Escreva quanto dariam os dois pacotes separados e, embaixo, o preço do kit." },
-  { t: "Dê o motivo para levar dois", d: "“Um Suave para você, um Clássico para presentear.”" },
-  { t: "Comemore cada pedido", d: "“A Ana garantiu o kit! Obrigado, Ana.” Uma palma ou um sino puxa o próximo." },
-  { t: "Prazo e estoque, só de verdade", d: "Nunca diga “restam 10” nem mostre cronômetro se não houver limite ligado na oferta." },
+  { t: "Repetir sem medo", d: "Quem entra fica pouco. Os estúdios falam a mesma oferta vinte vezes, até a venda sair." },
+  { t: "O preparo ao vivo", d: "Moer, passar o café e levar a xícara até quase encostar na lente." },
+  { t: "A conta do kit na tela", d: "Quanto dariam os dois pacotes separados e, embaixo, o preço do kit." },
+  { t: "Um motivo para levar dois", d: "“Um Suave para você, um Clássico para presentear.”" },
+  { t: "Cada pedido comemorado", d: "“A Ana garantiu o kit! Obrigado, Ana.” Uma palma ou um sino costuma puxar o próximo." },
+  { t: "Prazo e estoque, só os de verdade", d: "“Restam 10” e cronômetro funcionam quando existe um limite ligado na oferta. Sem isso, é melhor não usar." },
 ];
 
 export const cenario = [
@@ -311,6 +311,43 @@ export const naoPode = [
   "Inventar estoque baixo ou prazo",
 ];
 
+// ── Sobre café: o que ajuda a falar do produto com segurança ──
+export const saber = [
+  { t: "O que é café especial", d: "Provadores certificados dão ao café uma nota de 0 a 100 na escala SCA, olhando aroma, doçura, acidez, corpo e finalização. A partir de 80, o café é chamado de especial." },
+  { t: "Arábica e conilon", d: "São as duas espécies mais plantadas. O arábica costuma ser mais doce e aromático; o conilon, mais amargo e encorpado. O Café Canastra é 100% arábica." },
+  { t: "Por que a altitude importa", d: "Em lugares altos e frescos o fruto amadurece mais devagar e concentra mais doçura. A Fazenda Divinéia fica a 1.250 m." },
+  { t: "O que a torra muda", d: "A clara deixa o café mais ácido e frutado. A média equilibra doçura e corpo. A escura traz mais intensidade, com caramelo e chocolate." },
+  { t: "Frescor", d: "O café perde aroma depois de torrado, e mais rápido depois de moído. Por isso o grão dura mais que o pó, e o pacote fechado, longe de luz e calor, faz diferença." },
+  { t: "Uma receita simples", d: "10 g de café para cada 100 ml de água: 1 kg rende umas 100 xícaras. A água logo depois de ferver, e não fervendo, queima menos o pó." },
+];
+
+export const palavras = [
+  { t: "Corpo", d: "O peso do café na boca: ralo como chá ou denso como leite." },
+  { t: "Acidez", d: "O frescor que lembra fruta. Em café bom, é qualidade." },
+  { t: "Doçura", d: "O doce natural do grão maduro, sem açúcar." },
+  { t: "Finalização", d: "O gosto que fica depois do gole." },
+];
+
+export const cafes = [
+  { img: "suave-500-moido.jpg", nome: "Suave", pacote: "Pacote kraft", torra: "Torra média", linha: "Encorpado, lembra chocolate, com final cítrico." },
+  { img: "classico-500-moido.jpg", nome: "Clássico", pacote: "Pacote preto", torra: "Torra escura", linha: "Mais intenso, lembra caramelo e chocolate." },
+  { img: "canela-250.jpg", nome: "Canela", pacote: "Pacote vermelho", torra: "Torra média", linha: "Café especial com canela de verdade, sem açúcar e sem aroma artificial." },
+  { img: "microlote-moido.jpg", nome: "Microlote", pacote: "Pacote ilustrado", torra: "Torra média clara", linha: "Lote fermentado, 86 pontos. Lembra cana-de-açúcar, com corpo licoroso e final cítrico." },
+];
+
+export const pautas = [
+  "O que quer dizer “84 pontos” no pacote",
+  "Suave ou Clássico: os dois lado a lado, e para quem é cada um",
+  "Quantas xícaras rende 1 kg de café",
+  "Como eu guardo o café depois de aberto",
+  "Meu café da manhã, do pó à xícara",
+  "Provei sem açúcar pela primeira vez",
+  "Grão ou moído: qual escolher",
+  "O drip no trabalho: café coado sem coador",
+  "Café com canela de verdade: abrindo e cheirando",
+  "Café como presente: montando o kit",
+];
+
 export const dezembro = [
   { img: "kit-degustacao.jpg", nome: "Kit Degustação", linha: "Três cafés de 250 g: presente pronto." },
   { img: "suave-500-moido.jpg", nome: "500 g ou 250 g", linha: "Cabe no amigo secreto." },
@@ -318,11 +355,19 @@ export const dezembro = [
   { img: "kit-mix-2x1kg.jpg", nome: "Kit 2 kg", linha: "Suave e Clássico: um para você, um para presentear." },
 ];
 
-export const secoes = [
-  { id: "comece", rotulo: "Comece" },
-  { id: "videos", rotulo: "Vídeos" },
-  { id: "formatos", rotulo: "Formatos" },
-  { id: "exemplos", rotulo: "Exemplos" },
-  { id: "live", rotulo: "Live" },
-  { id: "regras", rotulo: "Regras" },
+// As seções da plataforma, na ordem sugerida de leitura. `aba` = aparece na barra de baixo do celular.
+export type Secao = {
+  slug: string; href: string; rotulo: string; titulo: string; linha: string;
+  cor: "sol" | "cereja" | "folha" | "ceu" | "cafe"; aba?: string;
+};
+const B = "/convidados";
+export const secoes: Secao[] = [
+  { slug: "comece", href: `${B}/comece/`, rotulo: "Comece", titulo: "Por onde começar", linha: "O que veio no kit e um caminho até o primeiro vídeo.", cor: "sol" },
+  { slug: "cafe", href: `${B}/cafe/`, rotulo: "Sobre o café", titulo: "Sobre o café", linha: "O básico para falar com segurança, e os quatro cafés da casa.", cor: "cafe", aba: "Café" },
+  { slug: "videos", href: `${B}/videos/`, rotulo: "Dicas de vídeo", titulo: "Dicas de vídeo", linha: "O que os vídeos que vendem café têm em comum.", cor: "cereja" },
+  { slug: "ideias", href: `${B}/ideias/`, rotulo: "Ideias de vídeo", titulo: "Ideias de vídeo", linha: "Oito formatos para gravar em casa e dez assuntos para falar.", cor: "folha", aba: "Ideias" },
+  { slug: "live", href: `${B}/live/`, rotulo: "Live", titulo: "Dicas de live", linha: "Doze ideias que as lives grandes usam, e o cenário.", cor: "ceu", aba: "Live" },
+  { slug: "exemplos", href: `${B}/exemplos/`, rotulo: "Exemplos", titulo: "Exemplos", linha: "Vídeos e lives de quem já vende, com link para assistir.", cor: "sol" },
+  { slug: "cuidados", href: `${B}/cuidados/`, rotulo: "Cuidados", titulo: "Cuidados", linha: "O que pode à vontade e o que é melhor evitar.", cor: "cereja" },
 ];
+export const inicio = `${B}/`;

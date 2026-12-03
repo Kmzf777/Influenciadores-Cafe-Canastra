@@ -5,9 +5,9 @@ import "./guia.css";
 // Estética dos PDFs dos criadores (Canastra-Content-Creator/tiktokshop/criadora/estilo_celular.css):
 // Bricolage Grotesque + Nunito, sol, cereja, folha, céu, café e creme.
 
-const titulo = "Time Canastra: guia do criador do Café Canastra";
+const titulo = "Time Canastra: ideias de conteúdo com o Café Canastra";
 const descricao =
-  "Como vender o Café Canastra no TikTok Shop: 8 formatos de vídeo, vídeos de exemplo com link, o roteiro da live e o que pode e não pode dizer.";
+  "Dicas para criadores do Café Canastra no TikTok Shop: sobre o café, ideias de vídeo e de live, e exemplos de quem já vende.";
 
 export const metadata: Metadata = {
   title: titulo,
@@ -28,7 +28,7 @@ export const viewport: Viewport = {
 // Antes da primeira pintura: liga as animações (só com JS) e pula a intro se ela já passou nesta visita.
 const antes =
   "(function(){var d=document.documentElement;d.classList.add('js');" +
-  "try{if(sessionStorage.getItem('tc-intro'))d.classList.add('sem-intro');else sessionStorage.setItem('tc-intro','1')}catch(e){}})();";
+  "try{if(!/^\\/convidados\\/?$/.test(location.pathname)||sessionStorage.getItem('tc-intro'))d.classList.add('sem-intro');else sessionStorage.setItem('tc-intro','1')}catch(e){}})();";
 
 export default function GuiaLayout({ children }: { children: React.ReactNode }) {
   return (

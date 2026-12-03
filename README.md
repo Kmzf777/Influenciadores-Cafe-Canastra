@@ -11,7 +11,7 @@ foi movido), celular primeiro. O kit de design fica em `public/assets/` e carreg
 
 | Endereço | Para quem |
 |---|---|
-| `/convidados/` | **Guia do criador (refeito em 03/12/2026):** tutorial de vídeo e live, sem conta de comissão. Intro de boas-vindas, 8 formatos, 19 vídeos de afiliados e 8 lives com link, pode e não pode. Layout próprio em `app/(guia)/`, conteúdo em `lib/guia-criador.ts`, estética dos PDFs dos criadores (Bricolage Grotesque + Nunito) |
+| `/convidados/` | **Plataforma do criador (03/12/2026):** homepage com intro animada, explicação e as 7 seções; cada seção é uma página curta (`comece`, `cafe`, `videos`, `ideias`, `live`, `exemplos`, `cuidados`). Menu lateral no PC; no celular, barra fixa embaixo com o botão Menu. Dicas, sem conta de comissão. Código em `app/(guia)/`, `components/criador/` e conteúdo em `lib/guia-criador.ts` |
 | `/solicitantes/` | 10%: criadores que pediram a amostra |
 | `/` | porta do QR: lê a UTM e manda para a página certa; sem UTM, mostra os dois botões |
 
