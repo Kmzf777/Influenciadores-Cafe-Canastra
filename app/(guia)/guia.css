@@ -95,7 +95,11 @@ a { color: inherit; }
 .intro__time path { fill: none; stroke: var(--cereja); stroke-width: 5; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-dasharray: 230; animation: traco .55s var(--suave) 2.85s backwards; }
 @keyframes traco { 0% { stroke-dashoffset: 230; opacity: 0; } 1% { opacity: 1; } }
 .intro__sub { font-weight: 700; font-size: 18px; margin-top: 18px; animation: sobe .6s var(--suave) 3.1s backwards; }
-.intro__pular { position: absolute; left: 0; right: 0; bottom: max(26px, env(safe-area-inset-bottom)); text-align: center; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; opacity: .55; animation: aparece .6s linear 3.3s backwards; }
+.intro__pular { position: absolute; left: 50%; bottom: max(34px, calc(env(safe-area-inset-bottom) + 18px)); translate: -50% 0; display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border: 0; border-radius: 99px; background: var(--cafe); color: #fff; font: 800 16px/1 var(--texto); letter-spacing: .02em; white-space: nowrap; cursor: pointer; box-shadow: 0 5px 0 rgba(0, 0, 0, .28); animation: sobe .6s var(--suave) 3.3s backwards, pulsa 1.8s ease-in-out 4.2s infinite; transition: transform .18s var(--suave), box-shadow .18s var(--suave); }
+.intro__pular .ic { transition: transform .18s var(--suave); }
+.intro__pular:active { transform: translateY(4px); box-shadow: 0 1px 0 rgba(0, 0, 0, .28); }
+@media (hover: hover) { .intro__pular:hover .ic { transform: translateX(3px); } }
+@keyframes pulsa { 50% { box-shadow: 0 5px 0 rgba(0, 0, 0, .28), 0 0 0 10px rgba(59, 36, 20, .12); } }
 @keyframes aparece { from { opacity: 0; } }
 @keyframes sobe { from { opacity: 0; transform: translateY(18px); } }
 @keyframes sai { from { clip-path: inset(0 0 0 0); } to { clip-path: inset(0 0 100% 0); visibility: hidden; } }
@@ -104,9 +108,11 @@ a { color: inherit; }
 .rastro--1 { z-index: 99; background: var(--cereja); animation-delay: calc(var(--fim) + .1s); }
 .rastro--2 { z-index: 98; background: var(--cafe); animation-delay: calc(var(--fim) + .2s); }
 /* toque para pular: a saída começa na hora */
-.intro-fim .intro { animation: sai .6s var(--corte) forwards; }
-.intro-fim .rastro--1 { animation-delay: .1s; }
-.intro-fim .rastro--2 { animation-delay: .2s; }
+/* com JS, a intro espera o toque em "Toque para entrar"; sem JS, sai sozinha (regras acima) */
+.js .intro, .js .rastro { animation: none; }
+.js.intro-fim .intro { animation: sai .6s var(--corte) forwards; }
+.js.intro-fim .rastro--1 { animation: sai .75s var(--corte) .1s forwards; }
+.js.intro-fim .rastro--2 { animation: sai .75s var(--corte) .2s forwards; }
 .sem-intro .intro, .sem-intro .rastro, .intro-ok .intro, .intro-ok .rastro { display: none; }
 
 /* ── menu: lateral no PC; barra de app + folha no celular ── */
@@ -523,7 +529,7 @@ h2.sub { font-size: 26px; }
 
 /* ── movimento ── */
 .entra { animation: sobe .7s var(--suave) backwards; animation-delay: calc(.1s + var(--i, 0) * 80ms); }
-.js:not(.sem-intro) .entra { animation-delay: calc(4.85s + var(--i, 0) * 80ms); }
+.js:not(.sem-intro):not(.intro-fim):not(.intro-ok) .entra { animation-play-state: paused; }
 .js.intro-fim .entra, .js.intro-ok .entra { animation-delay: calc(.3s + var(--i, 0) * 70ms); }
 .js .rev { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--suave), transform .7s var(--suave); transition-delay: calc(var(--i, 0) * 70ms); }
 .js .rev.on, .js.rev-seguro .rev { opacity: 1; transform: none; }
@@ -531,8 +537,11 @@ h2.sub { font-size: 26px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
-  .intro { animation: intro-some .4s linear 2.4s forwards !important; }
-  .rastro, .intro__pular { display: none; }
+  html:not(.js) .intro { animation: intro-some .4s linear 2.4s forwards !important; }
+  .js .intro { animation: none !important; }
+  .js.intro-fim .intro { animation: intro-some .3s linear forwards !important; animation-duration: .3s !important; }
+  .rastro { display: none; }
+  .intro__pular, .intro__forma { animation: none !important; }
   .js .rev { opacity: 1; transform: none; }
   @keyframes intro-some { to { opacity: 0; visibility: hidden; } }
 }

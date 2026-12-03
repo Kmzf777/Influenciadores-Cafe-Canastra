@@ -9,7 +9,7 @@ export default function Inicio() {
     <>
       {/* Intro de boas-vindas: motion só em CSS (≈4,6 s). As cores entram em faixas, o logo é revelado,
           as formas saltam e a frase sobe palavra por palavra. Toque para pular; o "já vi" fica no Vida. */}
-      <div className="intro" id="intro" aria-hidden="true">
+      <div className="intro" id="intro">
         <span className="intro__cor intro__cor--1" />
         <span className="intro__cor intro__cor--2" />
         <span className="intro__cor intro__cor--3" />
@@ -36,7 +36,7 @@ export default function Inicio() {
           </p>
           <p className="intro__sub">O café é nosso. A voz é sua.</p>
         </div>
-        <span className="intro__pular">Toque para entrar</span>
+        <button type="button" className="intro__pular" id="intro-entrar">Toque para entrar <Seta /></button>
       </div>
       <span className="rastro rastro--1" aria-hidden="true" />
       <span className="rastro rastro--2" aria-hidden="true" />

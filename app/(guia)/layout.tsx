@@ -25,10 +25,15 @@ export const viewport: Viewport = {
   themeColor: "#ffc83d",
 };
 
-// Antes da primeira pintura: liga as animações (só com JS) e pula a intro se ela já passou nesta visita.
+// Antes da primeira pintura: liga as animações (só com JS), pula a intro se ela já passou nesta visita
+// e liga o "Toque para entrar" (aqui, e não no React, para o toque valer desde o primeiro instante).
 const antes =
   "(function(){var d=document.documentElement;d.classList.add('js');" +
-  "try{if(!/^\\/convidados\\/?$/.test(location.pathname)||sessionStorage.getItem('tc-intro'))d.classList.add('sem-intro');else sessionStorage.setItem('tc-intro','1')}catch(e){}})();";
+  "try{if(!/^\\/convidados\\/?$/.test(location.pathname)||sessionStorage.getItem('tc-intro'))d.classList.add('sem-intro');else sessionStorage.setItem('tc-intro','1')}catch(e){}" +
+  "function sair(){if(d.classList.contains('intro-fim'))return;d.classList.add('intro-fim');setTimeout(function(){d.classList.add('intro-ok')},1100)}" +
+  "document.addEventListener('click',function(e){if(e.target&&e.target.closest&&e.target.closest('#intro'))sair()});" +
+  "document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '||e.key==='Escape')&&document.getElementById('intro')&&!d.classList.contains('sem-intro'))sair()});" +
+  "})();";
 
 export default function GuiaLayout({ children }: { children: React.ReactNode }) {
   return (

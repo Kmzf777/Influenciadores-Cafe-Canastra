@@ -16,16 +16,11 @@ export default function Vida() {
     const d = document.documentElement;
     const calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    // intro (só existe no início)
+    // intro: só existe no início e só sai com o toque (o clique é ligado no <head>, em app/(guia)/layout.tsx).
+    // Em qualquer outra página, ou se ela já passou, libera as entradas da capa.
     const intro = document.getElementById("intro");
-    const fechar = () => d.classList.add("intro-fim");
-    let t = 0;
-    if (intro && !d.classList.contains("sem-intro")) {
-      t = window.setTimeout(() => d.classList.add("intro-ok"), calmo ? 3000 : 5600);
-      intro.addEventListener("click", fechar);
-    } else {
-      d.classList.add("intro-ok");
-    }
+    if (!intro || d.classList.contains("sem-intro")) d.classList.add("intro-ok");
+    else document.getElementById("intro-entrar")?.focus({ preventScroll: true });
 
     // entra ao rolar
     const alvos = Array.from(document.querySelectorAll<HTMLElement>(".rev:not(.on)"));
@@ -63,9 +58,7 @@ export default function Vida() {
     aoRolar();
 
     return () => {
-      window.clearTimeout(t);
       window.clearTimeout(rede);
-      intro?.removeEventListener("click", fechar);
       io?.disconnect();
       window.removeEventListener("scroll", aoRolar);
     };
